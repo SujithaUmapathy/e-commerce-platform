@@ -5,6 +5,8 @@ import lombok.Data;
 
 //category like bath, fashion
 //each category can have many products
+//Keeping categories as reference data
+//Products just validate that the categoryId exists.
 @Data
 @Entity
 public class Category
